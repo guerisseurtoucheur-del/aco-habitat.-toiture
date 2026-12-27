@@ -1,5 +1,5 @@
 import Image from "next/image"
-import { Phone, ArrowRight, ShieldCheck, MapPin, Award, Search } from "lucide-react"
+import { Phone, ArrowRight, ShieldCheck, MapPin, Award, Search, Youtube } from "lucide-react"
 
 export function HeroSection() {
   return (
@@ -45,6 +45,16 @@ export function HeroSection() {
               02 33 31 19 79
             </a>
           </div>
+          <a
+            href="https://www.youtube.com/channel/UCa53HIbdTrZPM8nA9woCR2g"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Découvrir la chaîne YouTube ACO-HABITAT (nouvel onglet)"
+            className="animate-fade-up-delay-3 mt-3 inline-flex w-fit items-center justify-center gap-2 rounded-xl bg-red-600 px-6 py-4 text-base font-semibold text-white transition-colors hover:bg-red-700"
+          >
+            <Youtube size={19} aria-hidden="true" />
+            Notre chaîne YouTube
+          </a>
 
           {/* Trust row */}
           <div className="animate-fade-up-delay-3 mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-secondary-foreground">
